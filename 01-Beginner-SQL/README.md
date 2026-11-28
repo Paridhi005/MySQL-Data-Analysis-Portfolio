@@ -1,0 +1,1 @@
+Beginner SQL practice files.
