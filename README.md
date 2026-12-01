@@ -12,6 +12,10 @@ A structured collection of MySQL practice exercises and hands-on data analysis p
 | `04-Data-Cleaning-Project` | Data cleaning using the layoffs dataset |
 | `05-Exploratory-Data-Analysis` | Exploratory analysis using SQL queries |
 
+## Certifications
+- SQL for Data Analysis
+- SQL for Data Science
+
 ## Tools & Technologies
 - MySQL
 - SQL
