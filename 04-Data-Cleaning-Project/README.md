@@ -3,6 +3,11 @@
 ## Project Overview
 This project focuses on cleaning and preparing a global layoffs dataset using MySQL. The objective was to improve data quality and consistency before performing exploratory data analysis.
 
+## Key Findings
+- Cleaned and standardized a multi-year global layoffs dataset in MySQL—deduplicating records, normalizing inconsistent industry and country labels, converting date formats, and handling nulls.
+- Wrote multi-step CTEs and window functions (DENSE_RANK(), rolling SUM()) to track cumulative layoff waves, finding that ~65% of 2020's 80,998 layoffs hit in April–May alone and that Consumer (45,182) and Retail (43,613) were the hardest-hit sectors.
+- Highlighted the structural shift among the top 5 companies laid off each year—from travel and mobility leaders during the 2020 pandemic shock (Uber: 7,525; Booking.com: 4,375) to Big Tech cost-cutting in 2022 (Meta: 11,000; Amazon: 10,150).
+
 ## Tools Used
 - MySQL
 - MySQL Workbench
